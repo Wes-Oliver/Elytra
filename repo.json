@@ -1,0 +1,28 @@
+[
+  {
+    "Author": "Wes",
+    "Name": "Elytra",
+    "InternalName": "Elytra",
+    "AssemblyVersion": "0.9.1.0",
+    "Description": "Edit with /elytra shape, apply with /elytra live and pair with /elytra sync. Stop with /elytra off.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/WesleyLvr/Elytra",
+    "Tags": [
+      "appearance",
+      "animation",
+      "proportions"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Adjust local character proportions in real time.",
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/icon.png",
+    "LastUpdate": 1797283756,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.1.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.1.0/Elytra.zip",
+    "Changelog": "Online Sync now requires opt-in. Open Sync and choose Enable online Sync to reconnect your saved friends. Privacy persists across reloads."
+  }
+]
