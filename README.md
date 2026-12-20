@@ -10,12 +10,20 @@ Fine-tune proportions, compare changes against the original skeleton and save yo
 2. Open `/xlsettings` → **Experimental** → **Custom Plugin Repositories**. Add this URL, enable it and save.
 
    ```text
-   https://raw.githubusercontent.com/WesleyLvr/Elytra/main/repo.json
+   https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/repo.json
    ```
 
 3. Open `/xlplugins`, search for **Elytra** and install it. Open `/elytra` in game.
 
 Keep the repository enabled for updates. For automatic installation, allow automatic updates for Elytra in Dalamud. If your settings only notify you or only update the main repository, use the plugin installer to update manually. The development build does not update through this feed.
+
+### Moved from WesleyLvr/Elytra
+
+This repository moved from `WesleyLvr/Elytra` to `Wes-Oliver/Elytra`. It is the same plugin, author, versions and packages. If you added the old URL, Elytra keeps working while GitHub redirects the old address, but that redirect is not guaranteed to last. To switch:
+
+1. In **Custom Plugin Repositories**, add the new URL above, enable it and save.
+2. In `/xlplugins`, disable Elytra, delete it and install it again from the list. Dalamud ties an installed plugin to the URL it came from, so this is what moves updates to the new address. Your settings and saved looks are kept unless you also choose to delete the plugin's data.
+3. Remove the old `WesleyLvr` URL and save.
 
 ## First steps
 
