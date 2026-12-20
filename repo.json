@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.8.0",
+    "AssemblyVersion": "0.9.9.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Wes-Oliver/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/icon.png",
-    "LastUpdate": 1797804014,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.8.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.8.0/Elytra.zip",
-    "Changelog": "Fix: with a Head slider active, a gear piece that was still loading could reset the whole body for a few frames. Only parts attached to the head can hold a head edit back now. Fix: Undo and Redo include the Head sliders. Fix: a damaged settings file no longer stops Live from turning on at login. Fix: the compact editor keeps its rows current after switching characters. Smaller: Shift-drag on a percent value is finer, and the Length tab dot reflects Head changes."
+    "LastUpdate": 1797804237,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.9.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.9.0/Elytra.zip",
+    "Changelog": "New: your edits are kept as you make them. Slider changes, including the Head sliders, now survive a plugin reload or game restart without pressing Save. They are stored in a local file (editing.json) and are never sent. Save and Load still work as before, and Head values remain outside presets and Sync."
   }
 ]
