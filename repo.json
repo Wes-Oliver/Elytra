@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.9.0",
+    "AssemblyVersion": "0.9.10.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Wes-Oliver/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/icon.png",
-    "LastUpdate": 1797804237,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.9.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.9.0/Elytra.zip",
-    "Changelog": "New: your edits are kept as you make them. Slider changes, including the Head sliders, now survive a plugin reload or game restart without pressing Save. They are stored in a local file (editing.json) and are never sent. Save and Load still work as before, and Head values remain outside presets and Sync."
+    "LastUpdate": 1797805246,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.10.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.10.0/Elytra.zip",
+    "Changelog": "Changed: the editor pages now follow anatomy. All finger sliders sit together under Length > Fine with Tail on its own. Volume has four pages: Chest (neck, shoulders, chest and bust), Core (ribs, waist, hips, tail), Arms (arms and hands) and Legs (legs and feet). Find also matches group names such as bust or fingers. Saved presets, the library and Sync are unchanged."
   }
 ]
