@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.6.0",
+    "AssemblyVersion": "0.9.7.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/WesleyLvr/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/icon.png",
-    "LastUpdate": 1797796822,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.6.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.6.0/Elytra.zip",
-    "Changelog": "Sync: Retry stalled broker connections and subscriptions after an 8-second timeout. Show clearer connection errors and explain that private codes also require the broker."
+    "LastUpdate": 1797799462,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.7.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.7.0/Elytra.zip",
+    "Changelog": "New: experimental Head shape sliders (size, width, height and depth, up to 15%) at the top of Basics. They are local to this session: not saved and not synced. Fix: Live could wait forever on \"Mixed pose not ready\". It now continues when the pose is still consistent, and if it has to keep waiting the log explains why using counts only."
   }
 ]
