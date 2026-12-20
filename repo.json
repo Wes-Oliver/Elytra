@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.5.0",
+    "AssemblyVersion": "0.9.6.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/WesleyLvr/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/icon.png",
-    "LastUpdate": 1797655880,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.5.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.5.0/Elytra.zip",
-    "Changelog": "Elytra opens as a compact editor. The split-window icon adds the preview and pose recorder. An ON/OFF switch replaces Apply live and is remembered at login. Elytra starts ON after this update. With online Sync enabled, saved friends then reconnect automatically when nearby. Switch OFF or use Privacy to prevent this. Commands: /elytra on and /elytra off. Support is now automatic: feet while standing, hips while sitting, lying or riding. The compact Sync icon turns lime while sharing is live."
+    "LastUpdate": 1797796822,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.6.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WesleyLvr/Elytra/main/plugins/Elytra/0.9.6.0/Elytra.zip",
+    "Changelog": "Sync: Retry stalled broker connections and subscriptions after an 8-second timeout. Show clearer connection errors and explain that private codes also require the broker."
   }
 ]
