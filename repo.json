@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.12.0",
+    "AssemblyVersion": "0.9.13.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Wes-Oliver/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/icon.png",
-    "LastUpdate": 1797807924,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.12.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.12.0/Elytra.zip",
-    "Changelog": "Friends: enable Requests while closed to receive nearby invitations while Live is on, with a butterfly card to accept or decline. Off by default. Matching Add friend requests now pair without another click. Added invitation cooldowns."
+    "LastUpdate": 1797808017,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.13.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.13.0/Elytra.zip",
+    "Changelog": "New, experimental: Adaptive gaze under Volume > Head, off by default. It tilts your own head up or down, on your screen only, so it meets the edited height of the character yours is looking at. Vertical only and limited to 12 degrees. It has had automated tests only, so please report anything odd with hair, ears or face."
   }
 ]
