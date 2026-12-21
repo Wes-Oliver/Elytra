@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.14.0",
+    "AssemblyVersion": "0.9.15.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Wes-Oliver/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/icon.png",
-    "LastUpdate": 1797809934,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.14.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.14.0/Elytra.zip",
-    "Changelog": "Unlock the limits: click the ruby padlock left of Intensity to double body sliders to +/-50% and head sliders to +/-30% locally. Relocking preserves your values. Friends see normal limits. Older versions cannot load presets or codes that exceed the normal range."
+    "LastUpdate": 1797812981,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.15.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.15.0/Elytra.zip",
+    "Changelog": "Length > Motion: enable Hips to layer Sway_Main_002 over your current animation. Adjust speed and intensity. Off by default, remembered locally and never synced. Disable the same layer in Wes Studio to avoid doubling the movement."
   }
 ]
