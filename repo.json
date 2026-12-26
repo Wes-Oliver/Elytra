@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.18.0",
+    "AssemblyVersion": "0.9.19.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Wes-Oliver/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/icon.png",
-    "LastUpdate": 1797818484,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.18.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.18.0/Elytra.zip",
-    "Changelog": "Motion now has its own tab after Blends. Switching back to Length keeps your previous page."
+    "LastUpdate": 1798267039,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.19.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.19.0/Elytra.zip",
+    "Changelog": "Adds Breathing and Weight Shift under Motion > Presence, plus new Hips Sway controls. Neutral and Load now reset all four local head sliders. Morph starts with Neutral and Long stride. Removes a bundled preset."
   }
 ]
