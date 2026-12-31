@@ -3,7 +3,7 @@
     "Author": "Wes",
     "Name": "Elytra",
     "InternalName": "Elytra",
-    "AssemblyVersion": "0.9.20.0",
+    "AssemblyVersion": "0.9.21.0",
     "Description": "Edit with /elytra shape and pair with /elytra sync. Use /elytra on or /elytra off to remember your choice across logins.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Wes-Oliver/Elytra",
@@ -20,9 +20,9 @@
     "Punchline": "Adjust local character proportions in real time.",
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/icon.png",
-    "LastUpdate": 1798399372,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.20.0/Elytra.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.20.0/Elytra.zip",
-    "Changelog": "Name your presets when you save them. Save now asks for a name and adds the look to the preset menu and the Library. The menu lists all of your saved looks, favorites first, instead of only favorites. Reusing a name asks you to click Replace, so pressing Enter never overwrites a look. Load still recalls the last saved look."
+    "LastUpdate": 1798682839,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.21.0/Elytra.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Wes-Oliver/Elytra/main/plugins/Elytra/0.9.21.0/Elytra.zip",
+    "Changelog": "Hips Sway can now keep playing in combat and on a mount. Two new switches under Motion > Hips, both off by default. Combat also covers a drawn weapon and pauses while you run. On a mount or as a passenger, the hips turn in the saddle without the vertical bounce. Both are local: friends with Sync Motion still see your sway only while you stand or walk."
   }
 ]
